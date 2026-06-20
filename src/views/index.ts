@@ -1,4 +1,4 @@
-import { createPresenter, ui } from '@vurb/core';
+import { createPresenter, ui } from '@mcpfusion/core';
 import { JwtResponseModel, Base64ResponseModel } from '../models/index.js';
 
 export const JwtResponsePresenter = createPresenter('JwtResponse')

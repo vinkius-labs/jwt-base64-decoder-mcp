@@ -2,7 +2,8 @@
 
 An essential cybersecurity and debugging Model Context Protocol (MCP) server that empowers AI agents to safely parse, decode, and inspect JSON Web Tokens (JWT) and Base64 encoded payloads in real-time.
 
-[![Available on Vinkius Cloud](https://img.shields.io/badge/Run%20on-Vinkius%20Cloud-blue?style=for-the-badge)](https://vinkius.com/mcp/jwt-base64-decoder)
+[![Available on Vinkius Edge](https://img.shields.io/badge/Run%20on-Vinkius%20Edge-blue?style=for-the-badge)](https://vinkius.com/mcp/jwt-base64-decoder)
+[![Docker Pulls](https://img.shields.io/docker/pulls/vinkius/jwt-base64-decoder-mcp?style=for-the-badge&logo=docker&color=2496ed)](https://hub.docker.com/r/vinkius/jwt-base64-decoder-mcp)
 [![Built with MCP Fusion](https://img.shields.io/badge/Framework-MCP%20Fusion-success?style=for-the-badge)](https://www.npmjs.com/package/@mcpfusion/core)
 
 ## Why AI Agents Need Native Decoding
@@ -24,19 +25,25 @@ The **JWT & Base64 Decoder MCP** solves this critical blind spot. By passing the
 * `decode_base64`
   * **Function**: Strictly decodes Base64/Base64URL strings back into UTF-8 text or hex representation.
 
-## Run on Vinkius Cloud
-
-Attach this critical debugging capability to your agents instantly without managing infrastructure.
-
-👉 **[Deploy the JWT Decoder MCP via Vinkius](https://vinkius.com/mcp/jwt-base64-decoder)**
-
-Vinkius Cloud provides secure, stateless edge execution. We guarantee that decoded tokens are never stored, logged, or retained, ensuring strict security compliance.
-
-## Open-Source Architecture
+## Run on Vinkius Edge & Open-Source Architecture
 
 This project is built on [MCP Fusion](https://www.npmjs.com/package/@mcpfusion/core) for maximum security and type safety.
 
+### 1. Free Edge Hosting (Recommended)
+Attach this critical debugging capability to your agents instantly without managing infrastructure. **Vinkius provides FREE, highly available edge hosting for MCP servers.** 
+
+👉 **[Connect the JWT Decoder MCP via Vinkius](https://vinkius.com/mcp/jwt-base64-decoder)**
+
+Alternatively, you can deploy this exact server in seconds:
+```bash
+npx mcpfusion deploy
+```
+*Vinkius Edge provides secure, stateless edge execution. We guarantee that decoded tokens are never stored, logged, or retained, ensuring strict security compliance.*
+
+### 2. Local Development
+If you prefer to run this locally for auditing:
 ```bash
 npm install
+npm run build
 npm run dev
 ```

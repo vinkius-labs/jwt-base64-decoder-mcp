@@ -1,4 +1,4 @@
-import { f } from '../../f.js';
+import { f } from '../../mcpfusion.js';
 import { JwtResponsePresenter, Base64ResponsePresenter } from '../../views/index.js';
 import { decodeJwt, decodeBase64 } from '../../engine/logic.js';
 
